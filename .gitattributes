@@ -1,2 +1,45 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+import turtle
+
+t = turtle.Turtle()
+t.speed(3)
+
+# Tree
+t.color("green")
+t.penup()
+t.goto(0, 100)
+t.pendown()
+
+t.begin_fill()
+t.goto(-100, -100)
+t.goto(100, -100)
+t.goto(0, 100)
+t.end_fill()
+
+# Tree trunk
+t.color("brown")
+t.penup()
+t.goto(-20, -100)
+t.pendown()
+t.begin_fill()
+t.goto(20, -100)
+t.goto(20, -150)
+t.goto(-20, -150)
+t.goto(-20, -100)
+t.end_fill()
+
+# Star
+t.penup()
+t.goto(0, 120)
+t.color("yellow")
+t.dot(30)
+
+# Text
+t.goto(0, -200)
+t.color("red")
+t.write("God Jul!", align="center",
+        font=("Arial", 25, "bold"))
+
+turtle.done()
